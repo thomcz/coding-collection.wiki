@@ -17,6 +17,6 @@
 ## [Raspberry pi](Raspberry-Pi)
 
 ## [Other](Other)
-* [Tools](Other Tools)
+* [Tools](Other-Tools)
 * [Microsoft Stuff](Microsoft-Stuff)
 * [Exercise](Code-Exercise)
