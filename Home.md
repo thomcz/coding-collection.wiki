@@ -1,1 +1,1 @@
-This wiki contains stuff about coding.
+This wiki contains a collection of articles and lectures for coding and understanding CS stuff
