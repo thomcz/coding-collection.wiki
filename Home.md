@@ -1,1 +1,1 @@
-Welcome to the coding-collection wiki!
+This wiki contains stuff about coding.
