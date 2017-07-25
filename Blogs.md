@@ -1,0 +1,4 @@
+- [Coding Horror](https://blog.codinghorror.com/)
+- [Joel on Software](http://www.joelonsoftware.com/)
+- [Jon Skeet](https://codeblog.jonskeet.uk/)
+- [Doc Norton](http://docondev.com/)
