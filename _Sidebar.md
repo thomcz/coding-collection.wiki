@@ -1,22 +1,22 @@
-[Blogs](Blogs)
+## [Blogs](Blogs)
 
-Version Control
+## Version Control
 * [Git](Git)
 
-Coding
+## Coding
 * [IDE](IDE)
 * [Java](Java)
 * [Android](Android)
 * [C#](C#)
 * [Eclipse](Eclipse)
 
-Code Quality
+## Code Quality
 * [CI](CI)
 * [Testing](Testing)
 
-[Raspberry pi](Raspberry-Pi)
+## [Raspberry pi](Raspberry-Pi)
 
-[Other](Other)
+## [Other](Other)
 * [Tools](Other Tools)
 * [Microsoft Stuff](Microsoft-Stuff)
 * [Exercise](Code-Exercise)
