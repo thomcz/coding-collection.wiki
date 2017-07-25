@@ -1,0 +1,5 @@
+- [how to create a circular progress bar](http://stackoverflow.com/a/27269329)
+- [ViewHolder pattern](http://www.codeofaninja.com/2013/09/android-viewholder-pattern-example.html)
+- [how to create a web activity](https://developer.chrome.com/multidevice/webview/gettingstarted) ([how to handle deprecated method in WebViewClient](http://stackoverflow.com/a/36484720))
+- [display back button on an toolbar](http://stackoverflow.com/a/34997702)
+- [feedback via hockey app](https://hockeyapp.net/)
