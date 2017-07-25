@@ -3,6 +3,20 @@
 - [Motion sensor](http://tutorials-raspberrypi.de/raspberry-pi-bewegungsmelder-sensor-pir/)
 - [GPIO of raspberry pi 1](https://developer-blog.net/raspberry-pi-gpio-schnittstelle-teil-1/)
 - [how to use gpio](http://raspberrypiguide.de/howtos/raspberry-pi-gpio-how-to/)
-- [setup Wifi in command line](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
- - http://raspberrypihq.com/how-to-add-wifi-to-the-raspberry-pi/
 - [Put a raspberry pi zero into snes controller](https://www.youtube.com/watch?v=j5dXx0NhLxg)
+## Setup Wifi
+```
+sudo nano /etc/network/interfaces
+```
+```
+auto lo
+
+iface lo inet loopback
+iface eth0 inet dhcp
+
+allow-hotplug wlan0
+auto wlan0
+iface wlan0 inet dhcp
+   wpa-ssid "NETWORK_NAME"
+   wpa-psk "NETWORK_PASSWORD"
+```
