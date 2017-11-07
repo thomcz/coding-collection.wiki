@@ -9,6 +9,8 @@
 * [Android](Android)
 * [C#](C#)
 * [Eclipse](Eclipse)
+* [R](R)
+* [Python](Python)
 
 ## Code Quality
 * [CI](CI)
