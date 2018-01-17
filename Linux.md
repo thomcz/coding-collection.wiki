@@ -9,3 +9,25 @@ cat /etc/issue
 ```
 uname -r
 ```
+## Access usb drive from terminal
+
+1. Find what the drive is called
+```
+lsblk
+//or
+blkid
+//or
+fdisk -l
+```
+
+2. Create a mount point
+```
+mkdir /media/usb
+```
+
+3. Mount/Unmount
+```
+//sdb1 is the name found in step 1
+mount /dev/sdb1 /media/usb
+umount /media/usb
+```
