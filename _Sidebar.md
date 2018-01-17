@@ -21,6 +21,9 @@
 ## [Linux](Linux)
 * [Poky](Poky)
 
+## Editors
+* [vi](vi)
+
 ## [Other](Other)
 * [Tools](Other-Tools)
 * [Microsoft Stuff](Microsoft-Stuff)
