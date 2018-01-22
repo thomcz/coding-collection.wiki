@@ -9,6 +9,9 @@ tar zxvf apache-maven-3.x.y.tar.gz -C /usr/local/
 ```
 //if unpacked in another directory change /usr/local/ to actual path
 export PATH=/usr/local/apache-maven-3.x.y/bin:$PATH
+
+//Windows Powershell
+$env:PATH="C:\apache-maven-3.x.y\bin;$($env:Path)"
 ```
 4. Run "mvn --version" to verify that it is correctly installed.
 
