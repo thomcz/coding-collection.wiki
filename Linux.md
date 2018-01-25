@@ -31,3 +31,5 @@ mkdir /media/usb
 mount /dev/sdb1 /media/usb
 umount /media/usb
 ```
+
+## [Resize Partition](https://raspberrypi.stackexchange.com/questions/499/how-can-i-resize-my-root-partition)
