@@ -15,6 +15,7 @@
 * [Python](Python)
 
 ## Code Quality
+* [Design Patterns](design-patterns)
 * [CI](CI)
 * [Testing](Testing)
 
