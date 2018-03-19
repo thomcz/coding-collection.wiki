@@ -16,6 +16,7 @@
 
 ## Code Quality
 * [Design Patterns](design-patterns)
+* [Clean Code](clean-code)
 * [CI](CI)
 * [Testing](Testing)
 
