@@ -4,6 +4,7 @@
 * [Git](Git)
 
 ## Coding
+* [Debuging](Debuging)
 * [IDE](IDE)
 * [Java](Java)
 * [Android](Android)
