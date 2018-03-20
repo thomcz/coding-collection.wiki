@@ -5,7 +5,7 @@
 
 ## Coding
 * [Debugging](Debugging)
-* [OSgI](osgi)
+* [OSGi](osgi)
 * [IDE](IDE)
 * [Java](Java)
 * [Android](Android)
