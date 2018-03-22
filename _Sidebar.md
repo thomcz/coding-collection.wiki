@@ -13,6 +13,7 @@
 * [Eclipse](Eclipse)
 * [R](R)
 * [Python](Python)
+* [Angular](Angular)
 
 ## Code Quality
 * [Design Patterns](design-patterns)
