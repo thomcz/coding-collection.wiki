@@ -28,6 +28,11 @@ creates a new folder, src/app/somename/ and generates the three files of the Som
 ```
 ng generate component somename
 ```
+### Create Service
+Generates skeleton AppService class in src/app/app.service.ts
+```
+ng generate service app
+```
 ## Tutorial 
 - [Tour of Heroes](https://angular.io/tutorial)
 - [Flugsuche](https://jaxenter.de/angular-2-tutorial-typescript-43074)
