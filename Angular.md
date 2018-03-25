@@ -33,6 +33,8 @@ Generates skeleton AppService class in src/app/app.service.ts
 ```
 ng generate service app
 ```
+### [Sharing Data among Components](https://angularfirebase.com/lessons/sharing-data-between-angular-components-four-methods/)
+
 ## Tutorial 
 - [Tour of Heroes](https://angular.io/tutorial)
 - [Flugsuche](https://jaxenter.de/angular-2-tutorial-typescript-43074)
