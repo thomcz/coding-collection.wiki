@@ -1,0 +1,2 @@
+- [Scripting Language vs. Programming Language](https://stackoverflow.com/a/17253557)
+  - Scripting languages are programming languages that don't require an explicit compilation step.
