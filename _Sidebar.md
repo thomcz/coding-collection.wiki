@@ -3,7 +3,7 @@
 ## Version Control
 * [Git](Git)
 
-## Coding
+## [Coding](coding)
 * [Debugging](Debugging)
 * [OSGi](osgi)
 * [IDE](IDE)
