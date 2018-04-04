@@ -9,3 +9,5 @@
   - Create `IQuoteService`, `QuoteService` and `QuoteConsumer` as described in the tutorial
   - Export Plugins as `Deployable plug-ins and fragments` as described in the tutorial
   - To use declarative services in Felix only [Service Component Runtime (SCR)](http://felix.apache.org/documentation/subprojects/apache-felix-service-component-runtime.html) (Apache implementation of declarative services) is needed
+  - install and start all bundles using `start file:/path/bundle.jar` command
+ 
