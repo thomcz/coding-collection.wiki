@@ -15,6 +15,7 @@
 * [Python](Python)
 * [Angular](Angular)
 * [NodeJS](NodeJs)
+* [CSS](css)
 
 ## Code Quality
 * [Design Patterns](design-patterns)
