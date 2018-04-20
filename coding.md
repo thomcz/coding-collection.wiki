@@ -1,2 +1,5 @@
 - [Scripting Language vs. Programming Language](https://stackoverflow.com/a/17253557)
   - Scripting languages are programming languages that don't require an explicit compilation step.
+- [what doeas `static` keyword mean?](https://stackoverflow.com/a/2649252)
+  - variable or method marked as such is available at the class level. In other words, you don't need to create an instance of the class to access it.
+  - a static field is shared by all instances of the class
