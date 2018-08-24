@@ -5,6 +5,37 @@
 - [nested classes](http://docs.oracle.com/javase/tutorial/java/javaOO/nested.html)
 - [visibility and access of member](http://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html)
 
+# Generics
+## Generics (Java) vs. Templates (C++)
+Generics are defined by erasure meaning the following examples have the same byte code:
+``` 
+List<String> w = new ArrayList<>();
+String s = w.get(0);
+
+List w = new ArrayList();
+String s = (String) w.get(0);
+```
+Templates are defined by expansion meaning each of the following creates a new copy of the code:
+```
+List<Integer> u; ...
+List<Number> v; ...
+List<String> w; ...
+```
+
+## Wildcards
+`List<? extends T>` 
+- ? is subtype of T
+- Get elements out of List, but cannot put elements into List, because another element of subtyp of T can already be in List
+
+`List<? super T>` 
+- ? is supertype of T
+- Put elements into List, but cannot get elements ou of List
+
+**Get/Put Principle**
+- use extends if you always get elements out of a list
+- use super if you always put elements into a list
+- use neither of them if you do both 
+
 # Coding
 - [how to implement singelton pattern in Java?](http://www.drdobbs.com/jvm/creating-and-destroying-java-objects-par/208403883?pgno=3)
 - [Class Builder pattern](https://jlordiales.me/2012/12/13/the-builder-pattern-in-practice/)
