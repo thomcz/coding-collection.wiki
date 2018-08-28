@@ -36,6 +36,19 @@ List<String> w; ...
 - use super if you always put elements into a list
 - use neither of them if you do both 
 
+Bounded Type Variable
+- always indicated by the keyword `extends`
+```
+// means T is bound by Comparable<T> and T must implement that interface
+public static <T extends Comparable<T>> T max(Collection<T> coll) {
+    T candidate = coll.iterator().next();
+    for (T elt : coll) {
+        if (candidate.compareTo(elt) < 0) candidate = elt;
+    }
+    return candidate;
+}
+```
+
 # Coding
 - [how to implement singelton pattern in Java?](http://www.drdobbs.com/jvm/creating-and-destroying-java-objects-par/208403883?pgno=3)
 - [Class Builder pattern](https://jlordiales.me/2012/12/13/the-builder-pattern-in-practice/)
