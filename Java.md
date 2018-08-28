@@ -4,6 +4,7 @@
 - [what does serialization of an object mean?](http://stackoverflow.com/a/447920)
 - [nested classes](http://docs.oracle.com/javase/tutorial/java/javaOO/nested.html)
 - [visibility and access of member](http://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html)
+- [Generics and Collections](https://github.com/thomcz/coding-collection/wiki/Generics)
 
 # Coding
 - [how to implement singelton pattern in Java?](http://www.drdobbs.com/jvm/creating-and-destroying-java-objects-par/208403883?pgno=3)
