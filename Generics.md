@@ -67,5 +67,18 @@ assert a.getId() == 0 && b.getId() == 1 && Cell.getCount() == 2;
 Cell<Integer>.getCount(); // compile-time error
 Cell<?>.getCount();       // compile-time error
 ```
+## Design Pattern
+### Visitor
+### Strategy
+### Observer
+# Collections
+## CheckedList
+- ensure the collection doesn't get anything in it of the wrong type
+- used if old code is used where Generics did not exist
+```
+Collections.checkedList(
+      new ArrayList<String>(uncertainList.size()), String.class
+      ).addAll(uncertainList);
+```
 # References
 [1] Java Generics and Collections, link: http://shop.oreilly.com/product/9780596527754.do
