@@ -1,6 +1,9 @@
 # Java
 - [Junit Rules](http://www.marcphilipp.de/blog/2011/12/22/junit-rules/)
 
+# C++
+- [Google Test Visual Studio Installation](https://stackoverflow.com/a/4222169)
+
 # Android
 ## General
 - how to test listview adapter [link1](http://stackoverflow.com/a/13731138), [link2](https://colabug.gitbooks.io/intro-to-android-workbook-2/content/list_views/holders.html)
