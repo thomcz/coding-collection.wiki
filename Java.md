@@ -22,6 +22,8 @@
   - In the case of **HashMap**, it replaces the old value with the new one.
   - In the case of **HashSet**, the item isn't inserted.
 
+- [Automating hashCode and equals with apache](https://www.oreilly.com/library/view/jakarta-commons-cookbook/059600706X/ch01s07.html)
+
 
 
 
