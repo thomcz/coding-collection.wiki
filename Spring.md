@@ -148,3 +148,23 @@ note: @Autowired is Spring's own (legacy) annotation. @Inject is part of @javax.
 ### @Resource
 - identify a specific target component by its unique name
 - If no name is explicitly specified, the default name is derived from the field name or setter method
+
+## Stereotypes
+### @Component
+- is a generic stereotype for any Spring-managed component
+- Annotate other components (for example REST resource classes) with component stereotype
+
+### @Repository
+- DAO class
+- all database access logic should be in DAO classes.
+
+### @Service
+- is a service class
+- All business logic is in Service classes
+- Generally methods of service layer are covered under transaction
+- You can make multiple DAO calls from service method, if one transaction fails all transactions should rollback
+
+### Reason to use
+- easy to write an AOP pointcut that targets, for instance, all classes annotated with @Repository
+- don't have to write bean definitions in context xml file. Instead annotate classes and use those by autowiring
+- Specialized annotations help to clearly demarcate application layers (in a standard 3 tiers application).
