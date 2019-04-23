@@ -41,6 +41,37 @@ may have arguments in constructor
 <property name={id} ref={object id}/>/>
 ```
 
+#### Collection
+1. <list> is for List
+```
+<property name="bookList">
+      	<list>
+      	    <ref bean="book1"/>
+      	    <ref bean="book2"/>
+      	</list>
+</property> 
+```
+2. <set> is for Set
+3. <map> is for Map
+```
+<property name="myMap">
+	 <map>
+            <entry key="0" value="Map Value A"/>           
+            <entry key="1" value="Map Value B"/>
+         </map>
+</property> 
+```
+4. <props> is for Properties 
+```
+<property name="myProp">
+	<props>
+	    <prop key="propKeyA">Prop Value A</prop>
+	    <prop key="propKeyB">Prop Value B</prop>
+	</props>
+</property>     
+```
+
+
 ## [Scope](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-factory-scopes)
 control the scope of the objects created from a particular bean definition
 ### singleton
