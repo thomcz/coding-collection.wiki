@@ -128,3 +128,8 @@ public class SimpleMovieLister {
     // ...
 }
 ```
+
+## @Autowired /@Injection
+will tell Spring to search for a Spring bean which implements the required interface and place it automatically into the setter. 
+
+note: @Autowired is Spring's own (legacy) annotation. @Inject is part of @javax.inject.Inject that defines a standard for dependency injection similar to Spring.
