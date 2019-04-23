@@ -108,3 +108,23 @@ implement BeanPostProcessor
 - beforeInit Method
 - return of methods needs to be the object passed as argument
 - register my BeanPostProcessor as bean, but without id
+
+## Annotations
+### @Required
+- applies to bean property setter methods
+- indicates that the affected bean property must be populated at configuration time, through an explicit property value in a bean definition or through autowiring
+- allows for eager and explicit failure
+
+```
+public class SimpleMovieLister {
+
+    private MovieFinder movieFinder;
+
+    @Required
+    public void setMovieFinder(MovieFinder movieFinder) {
+        this.movieFinder = movieFinder;
+    }
+
+    // ...
+}
+```
