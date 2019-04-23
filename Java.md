@@ -12,6 +12,12 @@
 - [Class Builder pattern](https://jlordiales.me/2012/12/13/the-builder-pattern-in-practice/)
 - [Remove boilerplate code with Lombok](https://projectlombok.org/)
 - [Why use Stringbuilder](https://stackoverflow.com/a/5234160)
+- [JavaBean](https://stackoverflow.com/a/3295517) is just a standard
+
+  - All properties private (use getters/setters)
+  - A public no-argument constructor
+  - Implements Serializable.
+
 - [Difference between HashMap, LinkedHashMap and TreeMap](https://stackoverflow.com/a/2889800)
 - [Infinite Streams](http://www.baeldung.com/java-inifinite-streams)
 
