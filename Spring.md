@@ -60,3 +60,25 @@ Scopes a single bean definition to the lifecycle of a ServletContext. Only valid
 
 ### websocket
 Scopes a single bean definition to the lifecycle of a WebSocket. Only valid in the context of a web-aware Spring ApplicationContext.
+
+## [Bean Definition Inheritance](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-child-bean-definitions)
+- A child bean definition inherits configuration data from a parent definition. 
+- A child bean definition inherits scope, constructor argument values, property values, and method overrides from the parent, with the option to add new values
+- The child definition can override some values or add others as needed
+
+```
+
+
+<bean id="inheritedTestBean" abstract="true"
+        class="org.springframework.beans.TestBean">
+    <property name="name" value="parent"/>
+    <property name="age" value="1"/>
+</bean>
+
+<bean id="inheritsWithDifferentClass"
+        class="org.springframework.beans.DerivedTestBean"
+        parent="inheritedTestBean" init-method="initialize">  
+    <property name="name" value="override"/>
+    <!-- the age property value of 1 will be inherited from parent -->
+</bean>
+```
