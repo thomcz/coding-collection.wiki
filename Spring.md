@@ -99,6 +99,17 @@ public class ExampleBean {
 }
 
 ```
+@PostConstruct and @PreDestroy annotations are generally considered best practice
+```
+public class ExampleBean {
+
+    @PostConstruct
+    public void init() {
+        // do some initialization work
+    }
+}
+
+```
 
 ## BeanPostProcessor
 If you want to implement some custom logic after the Spring container finishes instantiating, configuring, and initializing a bean, you can plug in one or more custom BeanPostProcessor implementations.
@@ -129,7 +140,11 @@ public class SimpleMovieLister {
 }
 ```
 
-## @Autowired /@Injection
+### @Autowired /@Inject
 will tell Spring to search for a Spring bean which implements the required interface and place it automatically into the setter. 
 
 note: @Autowired is Spring's own (legacy) annotation. @Inject is part of @javax.inject.Inject that defines a standard for dependency injection similar to Spring.
+
+### @Resource
+- identify a specific target component by its unique name
+- If no name is explicitly specified, the default name is derived from the field name or setter method
