@@ -22,6 +22,10 @@ must not implement serializable
 may have arguments in constructor
 
 ### Injections
+#### Import xml into another
+```
+<import resource="classpath:spring-config.xml" />
+```
 #### setter
 ```
 <property name={id} value={class name}/>
