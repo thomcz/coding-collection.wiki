@@ -168,3 +168,7 @@ note: @Autowired is Spring's own (legacy) annotation. @Inject is part of @javax.
 - easy to write an AOP pointcut that targets, for instance, all classes annotated with @Repository
 - don't have to write bean definitions in context xml file. Instead annotate classes and use those by autowiring
 - Specialized annotations help to clearly demarcate application layers (in a standard 3 tiers application).
+
+## [Using MessageSource To Get Text From Property Files](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#context-functionality-messagesource)
+
+## [Event Handling](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#context-functionality-events)
