@@ -82,3 +82,29 @@ Scopes a single bean definition to the lifecycle of a WebSocket. Only valid in t
     <!-- the age property value of 1 will be inherited from parent -->
 </bean>
 ```
+
+## Lifecycle Callback
+interact with the container’s management of the bean lifecycle
+
+use init-method and destroy-method in bean definition metadata to not couple to Spring
+
+```
+<bean id="exampleInitBean" class="examples.ExampleBean" init-method="init"/>
+
+public class ExampleBean {
+
+    public void init() {
+        // do some initialization work
+    }
+}
+
+```
+
+## BeanPostProcessor
+If you want to implement some custom logic after the Spring container finishes instantiating, configuring, and initializing a bean, you can plug in one or more custom BeanPostProcessor implementations.
+
+implement BeanPostProcessor 
+- afterInit Method
+- beforeInit Method
+- return of methods needs to be the object passed as argument
+- register my BeanPostProcessor as bean, but without id
