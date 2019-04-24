@@ -78,6 +78,13 @@ may have arguments in constructor
 
 ## [Scope](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-factory-scopes)
 control the scope of the objects created from a particular bean definition
+```
+@Scope("prototype")
+@Repository
+public class MovieFinderImpl implements MovieFinder {
+    // ...
+}
+```
 ### singleton
 (Default) Scopes a single bean definition to a single object instance for each Spring IoC container. Use for stateless beans.
 
@@ -184,6 +191,10 @@ note: @Autowired is Spring's own (legacy) annotation. @Inject is part of @javax.
 - identify a specific target component by its unique name
 - If no name is explicitly specified, the default name is derived from the field name or setter method
 
+### Value
+```
+public TestBean testMethod(@Value("#{properties.test.value}") String value) { ... }
+```
 ## Stereotypes
 ### @Component
 - is a generic stereotype for any Spring-managed component
