@@ -1,0 +1,101 @@
+[ORM](https://en.wikipedia.org/wiki/Object-relational_mapping) (object-relational mapping) Tool
+
+in data layer
+
+implements [JPA](https://en.wikipedia.org/wiki/Java_Persistence_API)
+
+maps object into relational databases and visa versa
+
+# Java Database Connectivity (JDBC)
+- provides a set of Java API for accessing the relational databases from Java program
+- APIs enables Java programs to execute SQL statements and interact with any SQL compliant database
+- database independent 
+
+# Object-Relational Mapping (ORM)
+- is a programming technique for converting data between relational databases and object oriented programming languages
+- Hides details of SQL queries from OO logic.
+- No need to deal with the database implementation.
+- Transaction management and automatic key generation.
+
+# Hibernate
+- mapping Java classes to database tables using XML files
+- Provides simple APIs for storing and retrieving Java objects directly to and from the database.
+- If there is change in the database or in any table, then you need to change the XML file properties only.
+- uses JDBC
+
+## Configuration Object
+- created only once during application initialization
+- provides two keys components 
+  - Database Connection − This is handled through one or more configuration files supported by Hibernate. These files are hibernate.properties and hibernate.cfg.xml.
+  - Class Mapping Setup − This component creates the connection between the Java classes and database tables.
+
+## SessionFactory
+- configures Hibernate 
+- reads hibernate configuration file 
+- creates Session objects
+- thread safe
+- one SessionFactory object per database 
+```
+SessionFactory factory = new Configuration()
+                         .configure("hibernate.cfg.xml")
+                         .addAnnotatedClass(Student.class)
+                         .buildSessionFactory();
+```
+
+## Session
+- used to get a connection with a database
+- wraps JDBS connection
+- used to save/retrieve objects
+```
+Session session = factory.getCurrentSession();
+```
+
+## Primary Key
+- unique id for each row in a table
+- cannot be null value
+- 
+## Annotations
+use ``` javax.persistence ``` package
+
+### @Entity
+- marks class as an entity bean
+- must have a no-argument constructor (at least protected scope)
+
+### @Table
+- details of table that will be used to persist entity in database
+- 4 attributes
+  - name
+  - catalogue
+  - schema
+  - constraints
+
+### @Id
+- primary key
+- automatically determines the most appropriate primary key generation strategy
+- override generation strategy by applying @GeneratedValue
+  - strategy (check database for what is supported)
+    - GenerationType.AUTO: Pick appropriate strategy
+    - GenerationType.IDENTITY: using database identity column (auto increment)
+    - GenerationType.SEQUENCE: using database sequence
+    - GenerationType.TABLE: using database table to ensure uniqueness
+  - generator
+
+### @Column
+- specify details of the column to which a field or property will be mapped
+- attributes
+  - name
+  - length: size of the column
+  - nullable
+  - unique: only unique values
+
+## Create
+```
+Student student = new Student("Daffy", "Duck");
+session.save(student);
+```
+
+## Retrieve
+```
+//by id
+Student student = session.get(Student.class, student.getId());
+```
