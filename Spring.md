@@ -192,6 +192,7 @@ note: @Autowired is Spring's own (legacy) annotation. @Inject is part of @javax.
 - If no name is explicitly specified, the default name is derived from the field name or setter method
 
 ### Value
+can be used for injecting default values
 ```
 public TestBean testMethod(@Value("#{properties.test.value}") String value) { ... }
 ```
