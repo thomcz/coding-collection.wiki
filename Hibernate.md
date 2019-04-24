@@ -91,11 +91,80 @@ use ``` javax.persistence ``` package
 ## Create
 ```
 Student student = new Student("Daffy", "Duck");
+
+session.beginTransaction(); 
+
 session.save(student);
+
+session.getTransaction().commit();
 ```
 
 ## Retrieve
 ```
+Session session = factory.getCurrentSession();
+session.beginTransaction(); 
+
 //by id
 Student student = session.get(Student.class, student.getId());
+
+session.getTransaction().commit();
 ```
+## Hibernate Queury Language (HQL)
+### Clauses
+#### From
+load a complete persistent object
+```
+List<Student> students = session
+                         .createQuery("from Student")
+                         .getResultList();
+```
+#### As
+to assign aliases to the classes in HQL queries
+```
+...
+.createQuery("FROM Employee AS E")
+```
+
+#### Select
+obtain few properties of objects instead of the complete object
+```
+...
+.createQuery("SELECT E.firstName FROM Employee E")
+```
+
+#### Where
+narrow the specific object that are returned from storage
+```
+...
+.createQuery("FROM Employee E WHERE E.id = 10")
+```
+#### Order By
+- order the results by any property
+- ascending (ASC) or descending (DESC)
+```
+...
+.createQuery("FROM Employee E WHERE E.id > 10 ORDER BY E.salary DESC")
+```
+
+#### Group By
+- group it based on a value of an attribute
+- use the result to include an aggregate value
+```
+...
+.createQuery("SELECT SUM(E.salary), E.firtName FROM Employee E GROUP BY E.firstName")
+```
+### Aggregate 
+#### avg(property name)
+The average of a property's value
+
+#### count(property name or *)
+The number of times a property occurs in the results	
+
+#### max(property name)
+The maximum value of the property values
+
+#### min(property name)
+The minimum value of the property values 	
+
+#### sum(property name)
+The sum total of the property values
