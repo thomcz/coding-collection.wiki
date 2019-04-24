@@ -10,6 +10,7 @@
 * [Java](Java)
 * [Android](Android)
 * [Spring](Spring)
+* [Hibernate](Hibernate)
 * [C#](C#)
 * [Eclipse](Eclipse)
 * [R](R)
