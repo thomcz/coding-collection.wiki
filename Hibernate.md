@@ -226,3 +226,27 @@ public void validateAlcoholByVolume() {
 - annotate version field with ```@Version```
 - if saved new entities can have null versions
 - if updated entities can not have null versions
+
+## Relationships
+- use below annotation and ```@JoinColumn(name = "${name.of.column}")``` to config the column
+- to propagate entity state changes from Parents to Child entities use ```cascade = CascadeType.ALL```
+### 1:1
+- for each A max one B
+- two A instances can not share the same B instance
+- ```@OneToOne``` annotation
+- A can have a null reference to B
+
+### n:1
+- for each A max one B
+- two A instances can share the same B instance
+- ```@ManyToOne``` annotation
+
+### 1:n
+- A can reference many instances of B
+- Each B can only belong to one A
+- ```@OneToMany``` annotation
+
+### m:n
+- A can reference many instances of B
+- Each B can belong to many As
+- ```@ManyToMany``` annotation
