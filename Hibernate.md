@@ -99,7 +99,7 @@ session.save(student);
 session.getTransaction().commit();
 ```
 
-## Retrieve
+## Read
 ```
 Session session = factory.getCurrentSession();
 session.beginTransaction(); 
@@ -108,6 +108,28 @@ session.beginTransaction();
 Student student = session.get(Student.class, student.getId());
 
 session.getTransaction().commit();
+```
+
+## Update
+```
+//one student
+Student student = session.get(Student.class, student.getId());
+student.setFirstName("Scooby");
+//student is a persistent object, no need for calling a setter, getter or save method
+session.getTransaction().commit();
+
+//multiple students
+session.createQuery("update Student set email='foo@gmail.com'").executeUpdate();
+```
+## Delete
+```
+//one student
+Student student = session.get(Student.class, student.getId());
+session.delete(student);
+session.getTransaction().commit();
+
+//multiple students
+session.createQuery("delete from Student where email='foo@gmail.com'").executeUpdate();
 ```
 ## Hibernate Queury Language (HQL)
 ### Clauses
