@@ -218,3 +218,11 @@ public void validateAlcoholByVolume() {
   - convertToDatabaseColumn: converts your datatype into a database datatype
   - convertToEntityAttribute: converts a database datatype into your datatype
 - annotate your fields with ```@Convert(converter = MyAttributeConverter.class)``` 
+
+## Optimistic Locking
+- multiple users try to update same object at same time and one will be overwritten
+- if update also update version (increment)
+- if version does not match don't update
+- annotate version field with ```@Version```
+- if saved new entities can have null versions
+- if updated entities can not have null versions
