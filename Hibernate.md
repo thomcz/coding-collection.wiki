@@ -230,6 +230,7 @@ public void validateAlcoholByVolume() {
 ## Relationships
 - use below annotation and ```@JoinColumn(name = "${name.of.column}")``` to config the column
 - to propagate entity state changes from Parents to Child entities use ```cascade = CascadeType.ALL``` or [other](https://vladmihalcea.com/a-beginners-guide-to-jpa-and-hibernate-cascade-types/)
+- remove orphans (objects B is bound to A. A is removed. B still lives) by adding ```orphanRemoval = true``` to relationship annotation
 ### 1:1
 - for each A max one B
 - two A instances can not share the same B instance
