@@ -190,3 +190,24 @@ The minimum value of the property values
 
 #### sum(property name)
 The sum total of the property values
+
+## Validation
+- validate data before persisting it to database
+- JPA provides EntityListeners
+- provide method with return type void and no arguments
+- annotate it with @PrePersist and @PreUpdate
+```
+@PrePersist
+@PreUpdate
+public void validateAlcoholByVolume() {
+	if (alcoholByVolume == null) {
+		throw new IllegalArgumentException();
+	}
+	if (alcoholByVolume.precision() > 3) {
+		throw new IllegalArgumentException();
+	}
+	if (alcoholByVolume.scale() > 1) {
+		throw new IllegalArgumentException();
+	}
+}
+```
