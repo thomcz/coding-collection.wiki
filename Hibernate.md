@@ -211,3 +211,10 @@ public void validateAlcoholByVolume() {
 	}
 }
 ```
+
+## AttributeConverter
+- persist any Java datatype
+- implement AttributeConverter interface of JPA
+  - convertToDatabaseColumn: converts your datatype into a database datatype
+  - convertToEntityAttribute: converts a database datatype into your datatype
+- annotate your fields with ```@Convert(converter = MyAttributeConverter.class)``` 
