@@ -229,7 +229,7 @@ public void validateAlcoholByVolume() {
 
 ## Relationships
 - use below annotation and ```@JoinColumn(name = "${name.of.column}")``` to config the column
-- to propagate entity state changes from Parents to Child entities use ```cascade = CascadeType.ALL```
+- to propagate entity state changes from Parents to Child entities use ```cascade = CascadeType.ALL``` or [other](https://vladmihalcea.com/a-beginners-guide-to-jpa-and-hibernate-cascade-types/)
 ### 1:1
 - for each A max one B
 - two A instances can not share the same B instance
