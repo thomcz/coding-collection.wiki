@@ -260,3 +260,7 @@ public void validateAlcoholByVolume() {
 - default values: 
   - @OneToOne and @ManyToOne: EAGER
   - @OneToMany and @ManyToMany: LAZY
+- Objects that are loaded lazy are initialized with a proxy object
+  - proxy object is a sub class of the lazy loaded objects
+  - proxy object has all fields uninitialized
+  - real object is loaded after first method call
