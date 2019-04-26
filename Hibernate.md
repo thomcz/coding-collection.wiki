@@ -251,3 +251,12 @@ public void validateAlcoholByVolume() {
 - A can reference many instances of B
 - Each B can belong to many As
 - ```@ManyToMany``` annotation
+
+## Lazy Loading
+- ```FetchType``` specifies if relationship neads to be fetched 
+- ```EAGER```: relationship will be loaded immediately
+- ```LAZY```: relationship will be loaded on first use
+- set using attribute ```fetch```
+- default values: 
+  - @OneToOne and @ManyToOne: EAGER
+  - @OneToMany and @ManyToMany: LAZY
