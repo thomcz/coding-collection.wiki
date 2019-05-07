@@ -1,1 +1,3 @@
 - [codekata.com](http://codekata.com/)
+- [clean code developer school](https://ccd-school.de/coding-dojo/)
+- [code wars](https://www.codewars.com/)
