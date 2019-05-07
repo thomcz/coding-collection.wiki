@@ -1,5 +1,22 @@
 # Clean Code
 ## [Overview](http://clean-code-developer.de/)
+## [From STUPID to SOLID](https://williamdurand.fr/2013/07/30/from-stupid-to-solid-code/)
+### STUPID
+
+1. Singleton
+1. Tight Coupling
+1. Untestability
+1. Premature Optimization
+1. Indescriptive Naming
+1. Duplication
+
+### SOLID
+
+1. Single Responsibility Principle
+1. Open/Closed Principle
+1. Liskov Substitution Principle
+1. Interface Segregation Principle
+1. Dependency Inversion Principle
 
 ## [Object Calisthenics](https://williamdurand.fr/2013/06/03/object-calisthenics/)
 
