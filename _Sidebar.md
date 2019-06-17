@@ -17,6 +17,8 @@
 * [Python](Python)
 * [Angular](Angular)
 * [NodeJS](NodeJs)
+* [Typescript](Typescript)
+* [React](React)
 * [CSS](css)
 
 ## Code Quality
