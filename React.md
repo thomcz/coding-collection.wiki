@@ -1,3 +1,9 @@
+- create reusable UI components
+- change data, without reloading the page
+- MVC template
+- imposes a strict data flow (components react to state and props change)
+- clearly structure a project (container and functional components)
+
 ## Testing
 ### shallow()
 renders an element, but only one hierarchy level
