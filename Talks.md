@@ -1,0 +1,1 @@
+[J.B. Rainsberger - integrated tests are a scam](https://blog.thecodewhisperer.com/permalink/integrated-tests-are-a-scam)
