@@ -6,6 +6,7 @@
 - [visibility and access of member](http://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html)
 - [Generics and Collections](https://github.com/thomcz/coding-collection/wiki/Generics)
 - [Streams](https://github.com/thomcz/coding-collection/wiki/Streams)
+- [Projekt Lombok boilerplate code reduction](https://blog.codecentric.de/2015/11/ausdrucksstarker-code-project-lombok/)
 
 # Coding
 - [how to implement singelton pattern in Java?](http://www.drdobbs.com/jvm/creating-and-destroying-java-objects-par/208403883?pgno=3)
