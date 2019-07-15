@@ -35,3 +35,52 @@ set firstDay(date: Date) {
 }
 
 ```
+
+## Foreach won't break (also JavaScript)
+you can’t break forEach.
+
+```
+var arr = ["Kathmandu", "Pokhara", "Lumbini", "Gorkha"];
+ 
+arr.forEach(function(value, index, _arr) {
+    console.log(index + ": " + value);
+    return false;
+});
+
+output:
+0: Kathmandu
+1: Pokhara
+2: Lumbini
+3: Gorkha
+```
+
+### some
+the same as forEach but it break when the callback returns true.
+```
+var arr= ["Kathmandu", "Pokhara", "Lumbini", "Gorkha"];
+ 
+arr.some(function (value, index, _arr) {
+    console.log(index + ": " + value);
+    return value === "Pokhara";
+});
+
+output:	
+0: Kathmandu
+1: Pokhara
+```
+
+### each
+it’s expecting false to break the loop
+```var arr = ["Kathmandu", "Pokhara", "Lumbini", "Gorkha"];
+ 
+arr.every(function(value, index, _arr) {
+    console.log(index + ": " + value);
+    return value.indexOf("Lumbini") &amp;lt; 0;
+});
+
+output:	
+0: Kathmandu
+1: Pokhara
+2: Lumbini
+
+```
