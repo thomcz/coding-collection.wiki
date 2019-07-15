@@ -1,3 +1,5 @@
+## [don't use !important](https://uxengineer.com/css-specificity-avoid-important-css/#what-!important-do)
+
 ## center a `<div>` in another `<div>`?
 ``` 
 .inner {
