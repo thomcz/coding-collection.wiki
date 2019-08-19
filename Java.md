@@ -30,6 +30,23 @@
   - In the case of **HashSet**, the item isn't inserted.
 
 - [Automating hashCode and equals with apache](https://www.oreilly.com/library/view/jakarta-commons-cookbook/059600706X/ch01s07.html)
+## Static block vs. initializer block
+```
+static {
+  System.out.println("static init block")
+}
+
+{
+  System.out.println("init block")
+}
+```
+  - static block is called once when class is loaded
+    - used to init static variables
+  - init block is always called on object creation
+    - used for code that is shared among multiple constructors
+    - is called before constructor
+    - [is copied by compiler into constructor](https://stackoverflow.com/questions/2420389/static-initialization-blocks/2420404#comment22381342_2420466)
+
 
 
 
