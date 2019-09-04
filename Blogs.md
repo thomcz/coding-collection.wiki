@@ -2,3 +2,4 @@
 - [Joel on Software](http://www.joelonsoftware.com/)
 - [Jon Skeet](https://codeblog.jonskeet.uk/)
 - [Doc Norton](http://docondev.com/)
+- [Charity Majors](http://charity.wtf)
