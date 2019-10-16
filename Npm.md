@@ -1,0 +1,2 @@
+## Building and Publishing components
+[Building an Angular Component Library](https://medium.com/@nikolasleblanc/building-an-angular-4-component-library-with-the-angular-cli-and-ng-packagr-53b2ade0701e) and [Publish it to nexus repository](https://levelup.gitconnected.com/deploying-private-npm-packages-to-nexus-a16722cc8166)
