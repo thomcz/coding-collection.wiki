@@ -1,3 +1,5 @@
+**[What are unit tests, integration tests, smoke tests, and regression tests?](https://stackoverflow.com/a/520116)**
+
 **Colaboration Test**
 Does the Unit talks correctly to the next layer?
 
