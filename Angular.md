@@ -37,6 +37,9 @@ ng generate service app
 ### Helpfull
 - [Sharing Data among Components](https://angularfirebase.com/lessons/sharing-data-between-angular-components-four-methods/)
 
+## Debuging
+[Debuging with IntelliJ](https://blog.jetbrains.com/webstorm/2017/01/debugging-angular-apps/)
+
 ## Tutorial 
 - [Tour of Heroes](https://angular.io/tutorial)
 - [Flugsuche](https://jaxenter.de/angular-2-tutorial-typescript-43074)
