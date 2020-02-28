@@ -6,6 +6,7 @@
 - [visibility and access of member](http://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html)
 - [Generics and Collections](https://github.com/thomcz/coding-collection/wiki/Generics)
 - [Streams](https://github.com/thomcz/coding-collection/wiki/Streams)
+- [Java Operator Precedence](https://introcs.cs.princeton.edu/java/11precedence/)
 - [Projekt Lombok boilerplate code reduction](https://blog.codecentric.de/2015/11/ausdrucksstarker-code-project-lombok/)
 
 # Coding
