@@ -17,6 +17,7 @@
 * [R](R)
 * [Python](Python)
 * [Angular](Angular)
+* [RxJs](RxJs)
 * [NodeJS](NodeJs)
 * [Typescript](Typescript)
 * [React](React)
