@@ -84,3 +84,5 @@ output:
 2: Lumbini
 
 ```
+
+## [Indexable Types](https://www.typescriptlang.org/docs/handbook/interfaces.html#indexable-types)
