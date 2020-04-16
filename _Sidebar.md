@@ -43,6 +43,9 @@
 ## Networking
 * [RabbitMQ](RabbitMQ)
 
+## Architecture
+* [Microfrontends](Microfrontends)
+
 ## Editors
 * [vi](vi)
 
