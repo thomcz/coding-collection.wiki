@@ -3,3 +3,12 @@
 [angular-web-components](https://www.codementor.io/blog/angular-web-components-8e4n0r0zw7)
 
 [edge web components: createElement not found](https://medium.com/@anandgupta.08/custom-elements-polyfills-831e7a40d952)
+
+## Routing
+(not tested)
+https://github.com/tgrassl/angular-elements-routing
+
+https://medium.com/@tomastrajan/how-to-get-route-path-parameters-in-non-routed-angular-components-32fc90d9cb52
+
+## Other
+https://github.com/manfredsteyer/angular-microapp
