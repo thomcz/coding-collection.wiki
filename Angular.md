@@ -43,3 +43,6 @@ ng generate service app
 ## Tutorial 
 - [Tour of Heroes](https://angular.io/tutorial)
 - [Flugsuche](https://jaxenter.de/angular-2-tutorial-typescript-43074)
+
+## @Input 
+[using Behaviour Subject](https://scotch.io/tutorials/3-ways-to-pass-async-data-to-angular-2-child-components#toc-solution-3-use-rxjs-behaviorsubject)
