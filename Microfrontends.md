@@ -8,6 +8,7 @@
 (not tested)
 https://github.com/tgrassl/angular-elements-routing
 
+(not tested)
 https://medium.com/@tomastrajan/how-to-get-route-path-parameters-in-non-routed-angular-components-32fc90d9cb52
 
 ## Other
