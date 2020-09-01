@@ -86,3 +86,5 @@ output:
 ```
 
 ## [Indexable Types](https://www.typescriptlang.org/docs/handbook/interfaces.html#indexable-types)
+## [Change Detection](https://www.mokkapps.de/blog/the-last-guide-for-angular-change-detection-you-will-ever-need/)
+## [ExpressionChangedAfterItHasBeenCheckedError](https://indepth.dev/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error/)
