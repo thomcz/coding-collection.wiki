@@ -44,6 +44,7 @@
 * [Poky](Poky)
 
 ## Networking
+* [REST](REST)
 * [RabbitMQ](RabbitMQ)
 
 ## Architecture
