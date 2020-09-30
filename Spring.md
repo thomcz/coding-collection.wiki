@@ -219,3 +219,16 @@ public TestBean testMethod(@Value("#{properties.test.value}") String value) { ..
 ## [Using MessageSource To Get Text From Property Files](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#context-functionality-messagesource)
 
 ## [Event Handling](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#context-functionality-events)
+
+## Cron
+- in Scheduled tasks
+- CronSequenceGenerator returns next execution date
+- Get time between two executions
+```
+CronSequenceGenerator cronSequenceGenerator = new CronSequenceGenerator("0 0 5 * * *");
+Date next = cronSequenceGenerator.next(new Date());
+Date next2 = cronSequenceGenerator.next(next);
+LocalDateTime localDateTime = DateUtils.convertDateToUTCLocalDateTime(next);
+LocalDateTime localDateTime2 = DateUtils.convertDateToUTCLocalDateTime(next2);
+long between = ChronoUnit.SECONDS.between(localDateTime, localDateTime2);
+```
