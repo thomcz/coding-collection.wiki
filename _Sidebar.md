@@ -46,6 +46,7 @@
 
 ## Networking
 * [REST](REST)
+* [XSRF](xsrf)
 * [RabbitMQ](RabbitMQ)
 
 ## Architecture
