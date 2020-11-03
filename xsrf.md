@@ -4,9 +4,10 @@
 ## Angular
 - hat automatischen Mechanismus, wenn HttpClientXsrfModule in app.module.ts eingebunden wird, wird standartmäßig das cookieName: 'XSRF-TOKEN' und headerName: 'X-XSRF-TOKEN' verwendet. 
 - Kann auch selber gesetzt werden:
-```HttpClientXsrfModule.withOptions({
+```
+HttpClientXsrfModule.withOptions({
       cookieName: 'CSRF-TOKEN',
       headerName: 'X-CSRF-TOKEN'
-    })
+})
 ```
 - https://www.youtube.com/watch?v=9inczw6qtpY&feature=emb_logo
