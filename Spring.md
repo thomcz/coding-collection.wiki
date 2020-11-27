@@ -232,3 +232,5 @@ LocalDateTime localDateTime = DateUtils.convertDateToUTCLocalDateTime(next);
 LocalDateTime localDateTime2 = DateUtils.convertDateToUTCLocalDateTime(next2);
 long between = ChronoUnit.SECONDS.between(localDateTime, localDateTime2);
 ```
+
+## [Change Loglevel at runtime](https://www.baeldung.com/spring-boot-changing-log-level-at-runtime)
