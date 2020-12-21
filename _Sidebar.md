@@ -49,6 +49,9 @@
 * [XSRF](xsrf)
 * [RabbitMQ](RabbitMQ)
 
+## Cloud
+* [Azure](Azure)
+
 ## Architecture
 * [Microfrontends](Microfrontends)
 
