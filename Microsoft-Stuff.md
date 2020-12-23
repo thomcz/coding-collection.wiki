@@ -2,3 +2,5 @@
 - [MS Bot Framework](https://dev.botframework.com/)
 - [LUIS](https://www.luis.ai/home/index)
 - [App depoyment via Mobile Center](https://mobile.azure.com/login)
+
+- [Microsoft Learn](https://docs.microsoft.com/de-de/learn/)
