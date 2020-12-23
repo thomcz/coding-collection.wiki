@@ -31,14 +31,18 @@ Nutzer zahlen fuer SW die im Rahmen eines Abos verwendet wird
 [quickstart](https://docs.microsoft.com/de-de/azure/logic-apps/quickstart-create-first-logic-app-workflow)
 ## Compute Services
 ### [Container](https://azure.microsoft.com/de-de/services/container-instances/)
+## Iot
+[Iot Hub](https://azure.microsoft.com/de-de/services/iot-hub/)
+
+[Stream analytics](https://azure.microsoft.com/de-de/services/stream-analytics/)
+
+[Bsp fuer sensor](https://docs.microsoft.com/de-de/azure/iot-hub/iot-hub-live-data-visualization-in-web-apps)
+
+
 # Infrastructure Services
 ## Storage
 ### Speicherkonto
 [Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs/)
-## Iot
-Iot Hub
-Stream analytics
-Bsp fuer sensor
 
 ## Networking
 ### [Traffic Manager](https://azure.microsoft.com/de-de/services/traffic-manager/)
