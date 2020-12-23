@@ -35,10 +35,22 @@ Nutzer zahlen fuer SW die im Rahmen eines Abos verwendet wird
 ## Storage
 ### Speicherkonto
 [Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs/)
+## Iot
+Iot Hub
+Stream analytics
+Bsp fuer sensor
+
 ## Networking
 ### [Traffic Manager](https://azure.microsoft.com/de-de/services/traffic-manager/)
 
+# Security & Management
+## [Azure Actice Directory](https://azure.microsoft.com/de-de/services/active-directory/)
 
 
 # Integrations Beispiel Web App mit DB
 ## [Todo Tutorial](https://docs.microsoft.com/de-de/azure/app-service/tutorial-dotnetcore-sqldb-app?pivots=platform-windows)
+
+# Conferences
+[Ignite](https://myignite.microsoft.com/)
+
+[MyBuild](https://mybuild.microsoft.com)
