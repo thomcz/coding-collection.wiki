@@ -2,6 +2,8 @@
 ## find
 - find({field:value}) // finde Objekt mit field === value)
 - find({field: {$exists: true/false} }) // finde Objekt, dass Feld (nicht) hat
+- pattern: 
+  - find({value: /pattern/})
 
 ## [update](https://docs.mongodb.com/manual/reference/method/db.collection.update/)
 - update({field:value}, {$set:{somefield:someValue}})
