@@ -4,6 +4,7 @@
 - find({field: {$exists: true/false} }) // finde Objekt, dass Feld (nicht) hat
 - pattern: 
   - find({value: /pattern/})
+- { $and: [ { <expression1> }, { <expression2> } , ... , { <expressionN> } ] }
 
 ## [update](https://docs.mongodb.com/manual/reference/method/db.collection.update/)
 - update({field:value}, {$set:{somefield:someValue}})
