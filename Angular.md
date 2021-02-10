@@ -46,3 +46,5 @@ ng generate service app
 
 ## @Input 
 [using Behaviour Subject](https://scotch.io/tutorials/3-ways-to-pass-async-data-to-angular-2-child-components#toc-solution-3-use-rxjs-behaviorsubject)
+
+## [Proxy to BE server](https://angular.io/guide/build#proxying-to-a-backend-server)
