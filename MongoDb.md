@@ -41,6 +41,12 @@ db.collection.update(
   }
 }
 ```
+# Indexing
+## [index key ordering](https://support.mongodb.com/article/000019004), [blog](https://www.alexbevi.com/blog/2020/05/16/optimizing-mongodb-compound-indexes-the-equality-sort-range-esr-rule/)
+- Equality tests, in any order
+- Sort fields, in the order requested by the query
+- Range filters, in increasing order of cardinality
+
 # Java
 ## Testing
 - [Mock mongoDb driver](https://jaihirsch.github.io/straw-in-a-haystack/mongodb/2016/07/25/mocking-the-mongodb-java-driver/)
