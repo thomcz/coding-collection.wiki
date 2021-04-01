@@ -26,6 +26,7 @@ Nutzer zahlen fuer SW die im Rahmen eines Abos verwendet wird
 [Quickstart](https://docs.microsoft.com/de-de/azure/cosmos-db/create-cosmosdb-resources-portal)
 ## Application Platform
 ### [Function App](https://azure.microsoft.com/de-de/services/functions/)
+### [WebApp best practices](https://azure.github.io/AppService/2020/05/15/Robust-Apps-for-the-cloud.html)
 ## Integration
 ### [Logic App](https://azure.microsoft.com/de-de/services/logic-apps/)
 [quickstart](https://docs.microsoft.com/de-de/azure/logic-apps/quickstart-create-first-logic-app-workflow)
