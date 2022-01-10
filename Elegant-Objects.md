@@ -118,8 +118,35 @@ class CrlfString {
 ```
 
 ### Use Imutable
-- help readablity
+- helps readablity
 - no identity mutability: 
   - compare 2 objects -> change one of them -> you think they are still equal but are not
-- failure atomicity: Objects are always complete
+- failure atomicity: Objects are always complete -> helps thread safty
 - side effect free
+- do not use null
+
+## Tests
+- Tests > Documentation
+- mocks make implementation hard to change
+- use fakes instead of mocks
+  - in production code at best
+
+``` 
+interface Exchange {
+    float rate(String origin, String target);
+    final class Fake implements Exchange {
+        @Override
+        float rate(String origin, String target) {
+            return 1.234;
+        }
+    }
+}
+
+@Test
+void test() {
+    Exchange exchange = new Exchange.Fake();
+    Cash dollar = new Cash(exchange, 500);
+    Cash euro = dollar.in("EUR");
+    assert "6.17".euqals(euro.toString());
+}
+```
