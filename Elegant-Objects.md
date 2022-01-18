@@ -150,3 +150,58 @@ void test() {
     assert "6.17".euqals(euro.toString());
 }
 ```
+
+# Employment
+## fewer than 5 public methods
+- the bigger the class the lower its maintainability
+## do not use static
+### object vs computer thinking
+- rather define than give instruction
+
+```
+class Max implements Number {
+    private final Number a;
+    private final Number b;
+    public Max(Number left, Nuimber right) {
+        this.a = left;
+        this.b = right;
+    }
+}
+// x "is a" maximum between 5 and 9
+Number x = new Max(5,9);
+// vs static (procedural)
+int x = Math.max(5,9)
+
+```
+
+### declarative vs imperative
+- imperative: statements that change program state
+- Declarative: express logic of computation without describing control flow
+- in declarative style user decides when he wants result -> lazy evaluation
+
+## Objects vs. Data Structures
+- objects trigger code execution
+- get and set prefix asume object is data structure
+
+## do not use null as parameter or return value
+- instead use exceptions, list, arrays, optionals (java)
+- use null classes
+```
+class NullUser implements User {
+    private final String label;
+    NullUser(String name) {
+        this.label = name;
+    }
+    @Override
+    public String name() {
+        return this.label;
+    }
+    @Override
+    public void raise(Chash salary) {
+        // throw exception
+    }
+}
+```
+## fail fast instead of fail save
+- reveal errors immediately
+- if someone uses api wrong he has to handle exception
