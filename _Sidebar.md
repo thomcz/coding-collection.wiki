@@ -1,5 +1,6 @@
 ## [Blogs](Blogs)
 ## [Talks](Talks)
+## [Books](Books)
 
 ## Version Control
 * [Git](Git)
