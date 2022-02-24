@@ -32,6 +32,7 @@
 
 ## Code Quality
 * [Design Patterns](design-patterns)
+* [Elegant-Objects](Elegant-Objects)
 * [Clean Code](clean-code)
 * [CI](CI)
 * [Testing](Testing)
