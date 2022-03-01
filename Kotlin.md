@@ -45,3 +45,19 @@
   - still modify content using val array
 
 ## Functions
+Java void == Kotlin Unit
+- Unit is optional
+```fun foo(arg:String):Unit```
+- call by reference
+
+### Loops
+- ```while(condition) {}```
+- ```for (x in 1..10) {} // including 10```
+- ```for (x in 1 until 10) {} // excluding 10```
+- ```for (x in 10 downTo 1) {} // reverse order```
+- ```for (x in 1..10 step 2) {} // increase step size```
+- ```for (x in someArray) {} // loop through array elements```
+
+- 
+  
+
