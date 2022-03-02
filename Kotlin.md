@@ -58,6 +58,52 @@ Java void == Kotlin Unit
 - ```for (x in 1..10 step 2) {} // increase step size```
 - ```for (x in someArray) {} // loop through array elements```
 
-- 
-  
+## Classes
+- ```class Dog(val name: String){} // primary constructor```
+  - shortcut for
+    ``` 
+    class Dog(name_param: String){
+      val name = name_param
+    } 
+    ```
+- mix is also possible
+  ```
+  class Dog(val name: String){
+    val age = 10
+  } 
+  ```
+- initializer block are called when object is created. immediately after constructor was called
+  ```
+  class Dog(val name: String){
+    init {
+      println("Dog $name was created")
+    }
+  }
+  ```
+- multiple initializer block are possible. Run in order of definition
+- custom getter
+  ```
+  class Dog(val weight: String){
+    val weightInKg: Double
+      get() = weight / 2.2
+  }
+
+  val dog = Dog(2.2)
+  println(dog.weightInKg) // 1
+  ```
+- custom setter
+  ```
+  class Dog(weightParam: String){
+    var weight = weightParam
+      set(value) {
+        if (value > 0) field = value
+      }
+  }
+
+  val dog = Dog(2.2)
+  dog.weight = -1
+  println(dog.weightInKg) // 2.2
+  dog.weight = 10
+  println(dog.weightInKg) // 10
+  ```
 
