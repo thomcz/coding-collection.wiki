@@ -106,4 +106,49 @@ Java void == Kotlin Unit
   dog.weight = 10
   println(dog.weightInKg) // 10
   ```
+### Inheritance
+- explicitly mark classes and functions ```open``` for inheritance. otherwise subclasses cannot override member
+- ':' === Java ```extends```
+- call super class primary constructor in subclass header
+- override members with ```override``` keyword
+- override val property with var (the other way is forbidden)
+  - val property creates getter, if overriden with var, compiler adds a setter
+- override property type with subtype
+- class can inherit only one other class
+```
+open class Animal(val habitat:String) {
+  open val food = ""
+  open fun makeNoise() {}
+}
+class Hippo(habitat: String) : Animal(habitat) {
+  override var food = ""
+  override fun makeNoise() {}
+}
+```
+### abstract classes
+- cannot be instatiated
+- mark members with ```abstract``` keyword
+  - abstract member do not need to be ```open```
 
+```
+abstract class Animal {
+  abstract val food: String
+  abstract fun eat()
+}
+
+val animal = Animal() // compile error
+```
+### interfaces
+- class can implement multiple interfaces
+- can have default implementation
+- can have properties
+```
+interface Roamable {
+  fun roam() {
+    ...
+  }
+}
+class Animal : Roamable {
+  override fun roam() {...}
+}
+```
