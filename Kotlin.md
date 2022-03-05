@@ -49,6 +49,13 @@ Java void == Kotlin Unit
 - Unit is optional
 ```fun foo(arg:String):Unit```
 - call by reference
+- can have default values
+- pass arguments by naming them
+```
+fun test(foo:String, bar: String = "") {}
+
+test(foo = "foo", bar = "bar")
+```
 
 ### Loops
 - ```while(condition) {}```
@@ -106,6 +113,15 @@ Java void == Kotlin Unit
   dog.weight = 10
   println(dog.weightInKg) // 10
   ```
+- secondary constructor
+  - if class has primary constructor secondary constructor needs to delegate to primary
+```
+class Dog(name: String, weight: String) {
+  constructor(weight_param:String) : this("Foo", weight_param) {}
+}
+```
+- constructor can have default values (like functions)
+- call constructor using named arguments (like functions)
 ### Inheritance
 - explicitly mark classes and functions ```open``` for inheritance. otherwise subclasses cannot override member
 - ':' === Java ```extends```
@@ -151,4 +167,39 @@ interface Roamable {
 class Animal : Roamable {
   override fun roam() {...}
 }
+```
+### data classes
+- ```==``` calls ```equals```
+  - checks object equivalence
+- ```===``` checks object identity
+  - variables refer to same object
+  - does not rely on equals method
+- ```Any``` is Javas ```Object```
+  - hashCode
+  - toString
+  - equals
+- data classes automaticaly override equals, hashCode, toString function to check equality based on values of objects properties
+  - equals compares property values
+  - classes considering equal return same hashCode
+  - toString returns value for each property
+  - If properties are defined in class body they are not considered in functions
+- object destructure 
+  - data classes define ```componentN``` functions
+```
+data class Recipe(val title: String = "", val isVegetarian: Boolean = false) {}
+
+val r1 = Recipe("Chicken Bhuna")
+val r2 = Recipe("Chicken Bhuna", false)
+val r3 = Recipe(isVegetarian = true, title = "Thai Curry")
+
+r1 == r2 // true
+r1 === r2 // false
+r1.equals(r2) // true
+r1.hashCode().equals(r2.hashCode()) // true
+r1.toString() // Recipe(title=Chicken Bhuna)
+
+val title = r1.component1() // returns reference to first property in constructor
+val isVegetarian = r1.component2()
+
+val (title, isVegetatrian) = r1
 ```
