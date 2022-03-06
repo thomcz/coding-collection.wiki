@@ -203,3 +203,57 @@ val isVegetarian = r1.component2()
 
 val (title, isVegetatrian) = r1
 ```
+
+## Nulls
+- variables must explecitly declare that they are nullable
+- variables, parameters and return types can be nullable
+```
+var w : Wolf = null   // compile error
+var w : Wolf? = null  // works
+
+fun printInt(x:Int?) {}
+fun result() : Int? {}
+```
+- if you want to access member of nullable object compiler want's that you null check variable
+- safe call
+  - member acces only if object is not null
+  - expression return null if object is null
+  - ```let``` block runs code if value is not null
+    - ```it``` variable within let block refers to the null checked variable
+- elvis operator ```?:```
+  - if left side is not null return it. Otherwise return rigth side
+- ```!!``` throws null pointer exception
+```
+val w: Wolf? = null
+w.eat()     // compile error
+
+// manualy null check
+if (w != null) {
+  w.eat()   // works
+}
+
+// safe call
+w?.eat()
+
+w?.let {
+  println(it.hunger)
+}
+w?.hunger ?: -1 // if w is null -1 is returned
+w!!.hunger      // if w is null throw null pointer exception
+```
+## Exception
+- try catch like java
+- try and throw are expressions (unlike java)
+```
+// try expression
+// result is either string as integer or null
+val result = try {
+  str.toInt()
+} catch(e:Exception) {
+  null
+}
+
+// throw expression
+// if w not null assign h to w.hunger else throw Exception
+val h = w?.hunger ?: throw AnimalException()
+```
