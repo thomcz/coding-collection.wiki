@@ -291,5 +291,37 @@ recipes.getValue("Recipe1)      // r1
 val mutableRecipes: Map<String, Recipe> = mutableMapOf("Recipe1", r1,"Recipe2", r2,"Recipe3", r3)
 
 mutableRecipes.put("Recipe4", Recipe("Curry"))
+```
 
+## Generics
+- restrict Generics to supertype
+```
+class Contest<T: Pet> { ... }
+```
+- Generics can be uses outside of classe
+```
+fun <T: Pet> listPet(t: T): List<T> {...}
+```
+- if you want to use generic subtype in place of generic supertype the generic type needs to be covariant using ```out```
+```
+interface Retailer<T> { ... }
+
+val petRetailer: Retailer<Pet> = CatRetailer() // compile error
+
+// covariant version
+interface Retailer<out T> { ... }
+
+val petRetailer: Retailer<Pet> = CatRetailer() // works
+```
+- if you want to use generic supertype in place of generic subtype the generic type needs to be contravariant using ```in```
+  - class can be constructor contravariant only
+```
+class Vet<T: Pet> {...}
+
+val catContest = Contest<Cat>(Vet<Pet>()) // compile error
+
+// contravariant version
+class Vet<in T: Pet> {...}
+
+val catContest = Contest<Cat>(Vet<Pet>()) // works
 ```
