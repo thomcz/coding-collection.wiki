@@ -257,3 +257,39 @@ val result = try {
 // if w not null assign h to w.hunger else throw Exception
 val h = w?.hunger ?: throw AnimalException()
 ```
+
+## Collections
+- simple collections are immutable
+- if you want add / remove use MutableList/*Set/*Map
+### List
+```
+val shopping: List<String> = listOf("Tea", "Eggs")
+val mutableShopping: List<String> = mutableListOf("Tea", "Eggs")
+```
+### Set
+- uses hashcode to check if value already in set
+  - first compiler uses ```===``` to check new value against already contained values
+  - if false it uses ```==``` to check new value against already contained values
+```
+val friends: Set<String> = setOf("Adam", "Adam", "Sue") // ignores duplicates
+
+val fmutableFiends: Set<String> = mutableSetOf("Adam", "Adam", "Sue")
+
+```
+### Map
+```
+val r1 = Recipe("Chicken Soup")
+val r2 = Recipe("Beef Soup")
+val r3 = Recipe("Pork Soup")
+
+val recipes: Map<String, Recipe> = mapOf("Recipe1", r1,"Recipe2", r2,"Recipe3", r3)
+
+recipes.containsKey("Recipe1")  // true
+recipes.containsValue(r1)       // true
+recipes.getValue("Recipe1)      // r1
+
+val mutableRecipes: Map<String, Recipe> = mutableMapOf("Recipe1", r1,"Recipe2", r2,"Recipe3", r3)
+
+mutableRecipes.put("Recipe4", Recipe("Curry"))
+
+```
