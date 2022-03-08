@@ -325,3 +325,30 @@ class Vet<in T: Pet> {...}
 
 val catContest = Contest<Cat>(Vet<Pet>()) // works
 ```
+
+## Lambdas
+- defined within ```{}```
+- are anonymouse
+- can be assigned to variable
+- call ```invoke ``` to execute lambda
+- if single parameter and compile can infer type you can use ```it``` to refer to parameter
+- ```Unit``` if lambda has no return value
+- lambdas can be passed to functions
+  - functions having lambda parameters or return types are ```higher order functions```
+  - can be moved outside ```()```
+- can be return type
+- use typealias for assigning alternative name for existing type
+  ```
+  typealias Doubleconversion = (Double) -> Double
+  ```
+```
+val add = {x: Int, y:Int -> x + y}
+add.invoke(6,7)
+// or
+add(6,7)
+
+val addFive : (Int)->Int = {x -> x + 5}
+// compile can infer type of x
+val addFive: (Int) -> Int = {it + 5}
+
+```
