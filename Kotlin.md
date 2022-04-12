@@ -352,3 +352,6 @@ val addFive : (Int)->Int = {x -> x + 5}
 val addFive: (Int) -> Int = {it + 5}
 
 ```
+
+## JPA
+[Pitfalls](https://www.jpa-buddy.com/blog/best-practices-and-common-pitfalls/)
